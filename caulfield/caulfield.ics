@@ -242,6 +242,24 @@ DESCRIPTION:Race meeting at Caulfield Heath. Calendar window: 12 pm to 6 pm
  ght
 END:VEVENT
 BEGIN:VEVENT
+UID:mrc-5195459@caulfield-racing
+DTSTAMP:20261210T082037Z
+LAST-MODIFIED:20261210T082037Z
+SEQUENCE:0
+DTSTART:20270313T010000Z
+DTEND:20270313T070000Z
+SUMMARY:Caulfield Victorian Owners & Breeders Race Day
+LOCATION:Caulfield Racecourse\, Victoria\, Australia
+URL:https://mrc.racing.com/calendar/2027/03/13/caulfield-victorian-owners-b
+ reeders-race-day
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+DESCRIPTION:Race meeting at Caulfield. Calendar window: 12 pm to 6 pm Austr
+ alia/Melbourne\; this is a planning window\, not official race times. Sour
+ ce: https://mrc.racing.com/calendar/2027/03/13/caulfield-victorian-owners-
+ breeders-race-day
+END:VEVENT
+BEGIN:VEVENT
 UID:mrc-5195624@caulfield-racing
 DTSTAMP:20260914T031035Z
 LAST-MODIFIED:20260914T031035Z
@@ -292,6 +310,24 @@ DESCRIPTION:Race meeting at Caulfield Heath. Calendar window: 12 pm to 6 pm
   Australia/Melbourne\; this is a planning window\, not official race times
  . Source: https://mrc.racing.com/calendar/2027/03/24/caulfield-heath-twili
  ght
+END:VEVENT
+BEGIN:VEVENT
+UID:mrc-5195595@caulfield-racing
+DTSTAMP:20261210T082037Z
+LAST-MODIFIED:20261210T082037Z
+SEQUENCE:0
+DTSTART:20270329T010000Z
+DTEND:20270329T070000Z
+SUMMARY:Caulfield Heath Easter Monday
+LOCATION:Caulfield Heath Racecourse\, Victoria\, Australia
+URL:https://mrc.racing.com/calendar/2027/03/29/caulfield-heath-easter-monda
+ y
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+DESCRIPTION:Race meeting at Caulfield Heath. Calendar window: 12 pm to 6 pm
+  Australia/Melbourne\; this is a planning window\, not official race times
+ . Source: https://mrc.racing.com/calendar/2027/03/29/caulfield-heath-easte
+ r-monday
 END:VEVENT
 BEGIN:VEVENT
 UID:mrc-5195599@caulfield-racing
