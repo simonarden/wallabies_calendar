@@ -99,11 +99,11 @@
     "venue": "Caulfield"
   },
   "mrc-5195554@caulfield-racing": {
-    "cancelled": false,
+    "cancelled": true,
     "date": "2027-05-08",
-    "missing": 1,
-    "modified": "20261127T021611Z",
-    "sequence": 1,
+    "missing": 2,
+    "modified": "20261211T094606Z",
+    "sequence": 2,
     "title": "Caulfield Race Day",
     "uid": "mrc-5195554@caulfield-racing",
     "url": "https://mrc.racing.com/calendar/2027/05/08/caulfield-race-day",
@@ -264,11 +264,11 @@
     "venue": "Caulfield"
   },
   "mrc-5195878@caulfield-racing": {
-    "cancelled": false,
+    "cancelled": true,
     "date": "2027-05-01",
-    "missing": 1,
-    "modified": "20261127T021611Z",
-    "sequence": 1,
+    "missing": 2,
+    "modified": "20261211T094606Z",
+    "sequence": 2,
     "title": "Caulfield Race Day",
     "uid": "mrc-5195878@caulfield-racing",
     "url": "https://mrc.racing.com/calendar/2027/05/01/caulfield-race-day",

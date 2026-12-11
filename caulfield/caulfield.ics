@@ -399,15 +399,15 @@ DESCRIPTION:Race meeting at Caulfield Heath. Calendar window: 12 pm to 6 pm
 END:VEVENT
 BEGIN:VEVENT
 UID:mrc-5195878@caulfield-racing
-DTSTAMP:20261127T021611Z
-LAST-MODIFIED:20261127T021611Z
-SEQUENCE:1
+DTSTAMP:20261211T094606Z
+LAST-MODIFIED:20261211T094606Z
+SEQUENCE:2
 DTSTART:20270501T020000Z
 DTEND:20270501T080000Z
 SUMMARY:Caulfield Race Day
 LOCATION:Caulfield Racecourse\, Victoria\, Australia
 URL:https://mrc.racing.com/calendar/2027/05/01/caulfield-race-day
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 DESCRIPTION:Race meeting at Caulfield. Calendar window: 12 pm to 6 pm Austr
  alia/Melbourne\; this is a planning window\, not official race times. Sour
@@ -415,15 +415,15 @@ DESCRIPTION:Race meeting at Caulfield. Calendar window: 12 pm to 6 pm Austr
 END:VEVENT
 BEGIN:VEVENT
 UID:mrc-5195554@caulfield-racing
-DTSTAMP:20261127T021611Z
-LAST-MODIFIED:20261127T021611Z
-SEQUENCE:1
+DTSTAMP:20261211T094606Z
+LAST-MODIFIED:20261211T094606Z
+SEQUENCE:2
 DTSTART:20270508T020000Z
 DTEND:20270508T080000Z
 SUMMARY:Caulfield Race Day
 LOCATION:Caulfield Racecourse\, Victoria\, Australia
 URL:https://mrc.racing.com/calendar/2027/05/08/caulfield-race-day
-STATUS:CONFIRMED
+STATUS:CANCELLED
 TRANSP:TRANSPARENT
 DESCRIPTION:Race meeting at Caulfield. Calendar window: 12 pm to 6 pm Austr
  alia/Melbourne\; this is a planning window\, not official race times. Sour
