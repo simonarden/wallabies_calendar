@@ -101,7 +101,7 @@
   "mrc-5195554@caulfield-racing": {
     "cancelled": true,
     "date": "2027-05-08",
-    "missing": 2,
+    "missing": 3,
     "modified": "20261211T094606Z",
     "sequence": 2,
     "title": "Caulfield Race Day",
@@ -266,7 +266,7 @@
   "mrc-5195878@caulfield-racing": {
     "cancelled": true,
     "date": "2027-05-01",
-    "missing": 2,
+    "missing": 3,
     "modified": "20261211T094606Z",
     "sequence": 2,
     "title": "Caulfield Race Day",
