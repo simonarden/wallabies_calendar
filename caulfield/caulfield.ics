@@ -176,12 +176,12 @@ DESCRIPTION:Race meeting at Caulfield Heath. Calendar window: 12 pm to 6 pm
 END:VEVENT
 BEGIN:VEVENT
 UID:mrc-5195668@caulfield-racing
-DTSTAMP:20261127T021611Z
-LAST-MODIFIED:20261127T021611Z
-SEQUENCE:1
+DTSTAMP:20261214T083737Z
+LAST-MODIFIED:20261214T083737Z
+SEQUENCE:2
 DTSTART:20270215T010000Z
 DTEND:20270215T070000Z
-SUMMARY:Caulfield Super Bowl Monday
+SUMMARY:Sportsbet Caulfield Super Bowl Monday
 LOCATION:Caulfield Heath Racecourse\, Victoria\, Australia
 URL:https://mrc.racing.com/calendar/2027/02/15/caulfield-super-bowl-monday
 STATUS:CONFIRMED
